@@ -1,0 +1,86 @@
+# =========================================
+# Python
+# =========================================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+
+# =========================================
+# Poetry
+# =========================================
+# Poetry’s virtual environments (if created inside project)
+.poetry/
+.venv/
+venv/
+ENV/
+
+
+# Poetry lock files (keep `poetry.lock` tracked for reproducible builds)
+# If you don’t want lock file in repo, uncomment next line:
+# poetry.lock
+
+# =========================================
+# IDEs & Editors
+# =========================================
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# =========================================
+# OS Files
+# =========================================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Linux
+*~
+
+# =========================================
+# Logs & Misc
+# =========================================
+*.log
+*.pot
+*.mo
+
+
+# environment variable
+.env
